@@ -1,0 +1,86 @@
+Build a complete, runnable Next.js (App Router) + Tailwind CSS jewellery website frontend.
+
+Project type:
+- Next.js App Router
+- JavaScript (not TypeScript)
+- Tailwind CSS enabled
+
+Brand:
+- Luxury jewellery brand
+- White, black, gold theme
+- Clean, premium UI
+
+Pages to create (all must be functional and linked):
+
+PUBLIC WEBSITE
+1. Home page (/)
+   - Hero section with brand name
+   - CTA buttons to Products and Collections
+   - Featured products section
+   - Featured collections section
+
+2. Products listing page (/products)
+   - Sidebar filter UI (category, material, price – UI only)
+   - Grid of product cards
+   - Each product links to individual product page
+
+3. Product detail page (/products/[slug])
+   - Dynamic route
+   - Product name, price, description
+   - Image placeholder
+   - Related products section
+
+4. Collections page (/collections)
+   - Grid of collection cards
+   - Each links to individual collection page
+
+5. Collection detail page (/collections/[slug])
+   - Collection title
+   - List of products under that collection
+
+6. Blogs page (/blogs)
+   - List of blog cards
+
+7. Blog detail page (/blogs/[slug])
+   - Blog title
+   - Content placeholder
+
+8. About page (/about)
+
+9. Contact page (/contact)
+   - Contact form UI only
+
+ADMIN (PLACEHOLDER)
+10. Admin page (/admin)
+    - Simple dashboard placeholder
+    - Text: "Admin Panel – Phase 2"
+
+COMPONENTS (Reusable)
+- Navbar (with links: Home, Products, Collections, Blogs, Admin)
+- Footer
+- ProductCard
+- CollectionCard
+- BlogCard
+
+DATA
+- Use mock data arrays inside pages or a separate data file
+- Use realistic jewellery product names and prices
+- Use SEO-friendly slugs
+
+STRUCTURE REQUIREMENTS
+- Use app/ directory
+- Use route groups if needed
+- Create app/layout.js with Navbar and Footer
+- Create app/globals.css with Tailwind directives
+- No backend or database
+- No authentication
+- Everything must run without errors using `npm run dev`
+
+OUTPUT REQUIREMENTS
+- Generate ALL required files
+- Ensure all imports are correct
+- Ensure no missing files
+- Website must be clickable and demo-ready
+
+Goal:
+This is a client demo website that looks complete and professional.
