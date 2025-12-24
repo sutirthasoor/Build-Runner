@@ -1,6 +1,6 @@
 import { Product, Collection, Blog } from "@shared/schema";
 
-// INDIANIZED DATA
+// INDIANIZED DATA with Indian Prices (INR)
 export const MOCK_COLLECTIONS: Collection[] = [
   {
     id: 1,
@@ -30,7 +30,7 @@ export const MOCK_PRODUCTS: Product[] = [
     id: 1,
     name: "Surana Kundan Ring",
     slug: "surana-kundan-ring",
-    price: 12500,
+    price: 24500,
     description: "Hand-crafted 22k gold Kundan ring with emerald, traditional Indian craftsmanship.",
     category: "Rings",
     material: "Gold",
@@ -41,7 +41,7 @@ export const MOCK_PRODUCTS: Product[] = [
     id: 2,
     name: "Motichur Mala",
     slug: "motichur-mala",
-    price: 8900,
+    price: 18500,
     description: "Pearl strand necklace with 22k gold beads, inspired by Mughal designs.",
     category: "Necklaces",
     material: "Pearl",
@@ -52,7 +52,7 @@ export const MOCK_PRODUCTS: Product[] = [
     id: 3,
     name: "Kali Jadi Studs",
     slug: "kali-jadi-studs",
-    price: 4500,
+    price: 8500,
     description: "Black onyx studs set in 22k gold, traditional Jadi style for everyday elegance.",
     category: "Earrings",
     material: "Gold",
@@ -63,7 +63,7 @@ export const MOCK_PRODUCTS: Product[] = [
     id: 4,
     name: "Bangle Suvarnam",
     slug: "bangle-suvarnam",
-    price: 21000,
+    price: 42000,
     description: "22k gold bangle with traditional border design, perfect for festivals and celebrations.",
     category: "Bracelets",
     material: "Gold",
@@ -74,7 +74,7 @@ export const MOCK_PRODUCTS: Product[] = [
     id: 5,
     name: "Hira Chandni Hoops",
     slug: "hira-chandni-hoops",
-    price: 34000,
+    price: 85000,
     description: "Diamond-studded hoops with ethical sourcing, celestial inspired design.",
     category: "Earrings",
     material: "Diamond",
@@ -85,7 +85,7 @@ export const MOCK_PRODUCTS: Product[] = [
     id: 6,
     name: "Gulab Pendant",
     slug: "gulab-pendant",
-    price: 7500,
+    price: 15000,
     description: "Rose gold pendant with floral motifs, inspired by traditional Indian miniature art.",
     category: "Necklaces",
     material: "Rose Gold",
